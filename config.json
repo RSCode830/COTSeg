@@ -1,0 +1,46 @@
+{
+  "model": {
+    "in_channels": [3, 1, 1],
+    "num_classes": 6,
+    "dimension": 256,
+    "heads": 8,
+    "topology_layers": 2,
+    "pretrained": false,
+    "tau": 1.0,
+    "agreement_scale": 1.0,
+    "uncertainty_weight": 1.0,
+    "support_weight": 1.0
+  },
+  "class_names": ["impervious_surface", "building", "low_vegetation", "tree", "car", "clutter"],
+  "data": {
+    "train": "data/train.json",
+    "val": "data/val.json",
+    "test": null,
+    "normalization": [
+      {"mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]},
+      {"mean": [0.0], "std": [1.0]},
+      {"mean": [0.0], "std": [1.0]}
+    ],
+    "ignore_index": 255,
+    "allow_full_coverage": false,
+    "crop_size": 512,
+    "coverage_augmentation": true,
+    "coverage_min": 0.3,
+    "coverage_max": 0.9
+  },
+  "training": {
+    "epochs": 150,
+    "batch_size": 2,
+    "workers": 0,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "output": "artifacts/cotseg"
+  },
+  "loss": {
+    "ignore_index": 255,
+    "lambda_anchor": 0.1,
+    "lambda_modality": 0.1,
+    "lambda_reliability": 0.1
+  }
+}

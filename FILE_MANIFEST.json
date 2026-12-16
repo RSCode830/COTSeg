@@ -1,0 +1,83 @@
+{
+  "project": "COTSeg",
+  "prepared_date": "2026-12-16",
+  "status": "unpublished_draft_companion",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 58,
+      "sha256": "513b667261031b00c68a28ceae388fb0c916756cf1278756ab2d1927aa13c211"
+    },
+    {
+      "path": "check.py",
+      "bytes": 3251,
+      "sha256": "34177f3dd51c67ed4d912e4d69af4518dceef062c0c6a5a7f841a34bbde8d5fc"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1092,
+      "sha256": "d810b2d987492d59097d56614ff930737801f70816465ed9634a6e22117cf1c8"
+    },
+    {
+      "path": "cotseg/__init__.py",
+      "bytes": 63,
+      "sha256": "b6c1c0fae998231db83ce5057cda402a64e1137870dbeb20cc5effa4b487d616"
+    },
+    {
+      "path": "cotseg/data.py",
+      "bytes": 9899,
+      "sha256": "d236145ba66e5cb8a94a15baf35918894bf9feca3cf80a6fc06cf4712b05a079"
+    },
+    {
+      "path": "cotseg/losses.py",
+      "bytes": 2788,
+      "sha256": "3eabe85b1c25fa2fd992c53ac7f1916fdf11df3bfb47bcdcd5e58fa0dae8e3b2"
+    },
+    {
+      "path": "cotseg/metrics.py",
+      "bytes": 2275,
+      "sha256": "61c5274abbb3c448b0dd6c0bbe97b3e6d26e9ae08f5fdd7c482070d50e8cfed5"
+    },
+    {
+      "path": "cotseg/model.py",
+      "bytes": 13552,
+      "sha256": "37f6669e0246f5ed258e9e6508f64ba6f945a23fe8070e61dcd0378288281fa6"
+    },
+    {
+      "path": "LICENSE.torchvision",
+      "bytes": 1517,
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+    },
+    {
+      "path": "manifest.example.json",
+      "bytes": 231,
+      "sha256": "6a66e02dca3285fe846a89398bbc89ac431821ac4ab1cf557544b784d0dd0ec2"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 3267,
+      "sha256": "6831cc0b09538852a06a411f3ada1702d52c759c9e4f3d3c1384b5c932ffe1b5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4962,
+      "sha256": "ba3c1cc7618585ac5df69379351e50cb27fd207eed6c463c93c4410b6dd50126"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 63,
+      "sha256": "6f71d1ef69ab329d3cc7d406d2ccf7baf5f2262e8dd06dbfa853aacd5f78fec3"
+    },
+    {
+      "path": "run.py",
+      "bytes": 12741,
+      "sha256": "b77f4e4b5a214f5bf10784819031ab10217c058ad6593e3c510e479fe319c8d7"
+    },
+    {
+      "path": "SOURCE_CHECKS.json",
+      "bytes": 669,
+      "sha256": "de2d3e087f9da57e844fcd90264f1d737fcd911d72d415d5cb266c81357e6ec4"
+    }
+  ]
+}

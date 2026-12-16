@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "python_files": 7,
+  "scope": "AST, local imports, configuration compatibility and documentation links",
+  "model_imported": false,
+  "model_executed": false,
+  "gpu_probed": false,
+  "numerical_validation": "not_executed",
+  "help_checks": {
+    "status": "passed",
+    "arguments": [
+      [
+        "--help"
+      ],
+      [
+        "train",
+        "--help"
+      ],
+      [
+        "evaluate",
+        "--help"
+      ],
+      [
+        "predict",
+        "--help"
+      ]
+    ],
+    "framework_import_blocked": true
+  },
+  "review": "Independent static equation/shape and data/pipeline reviews completed"
+}

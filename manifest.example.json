@@ -1,0 +1,9 @@
+[
+  {
+    "id": "tile01_patch00",
+    "group": "tile01",
+    "modalities": ["samples/rgb.npy", "samples/nir.npy", null],
+    "masks": ["samples/rgb_valid.npy", "samples/nir_valid.npy", null],
+    "label": "samples/label.npy"
+  }
+]
